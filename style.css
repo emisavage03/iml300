@@ -1,0 +1,347 @@
+@font-face {
+  font-family: "denne";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/Denne-Chokipi.ttf?v=1731030108864");
+}
+
+@font-face {
+  font-family: "cloudsky";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/CLOUDSKY%20ITALIC%20PERSONAL%20USE.ttf?v=1731033211343");
+}
+
+@font-face {
+  font-family: "astral";
+  src: url(https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/Astral%20Delight.ttf?v=1731034177380);
+}
+
+@font-face {
+  font-family: "astralfill";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/Astral%20Delight%20Black.ttf?v=1731034180910");
+}
+
+@font-face {
+  font-family: "coolvetica";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/coolvetica%20rg.otf?v=1731035786198");
+}
+
+@font-face {
+  font-family: "altone1";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/Altone%20Trial-Oblique.ttf?v=1731467622133");
+}
+
+@font-face {
+  font-family: "liak";
+  src: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/Liak%20DEMO.ttf?v=1731468494236");
+}
+
+body {
+  background-color: #494a45;
+  margin: auto;
+  overflow-x: hidden;
+  cursor: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/regularbeetleresized.png?v=1731037945076"),
+    auto;
+ 
+}
+
+a {
+  font-size: 2vw;
+  color: #686A62;
+}
+a:hover {
+  cursor: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/highlightbeetleresized.png?v=1731037942954"),
+    auto;
+  color: #e4e9b2;
+}
+
+h1 {
+  font-family: "astralfill", serif;
+  display: inline-block;
+  color: white;
+  font-size: 8vw;
+  text-align: left;
+  position: absolute;
+}
+
+h1.layer {
+  font-family: "astralfill", serif;
+  position: absolute;
+  color: #e4e9b2;
+  top: 17vw;
+  left: 4vw;
+  z-index: -1;
+  line-height: 102%;
+  font-size: 9vw;
+  letter-spacing: 0.15vw;
+}
+
+h1.portfolio {
+  font-family: "astralfill", serif;
+  z-index: 2;
+  color: #e4e9b2;
+  transform: rotate(270deg);
+  font-size: 3vw;
+  top: 8vw;
+  left: -1.5vw;
+  font-weight: lighter;
+}
+
+img.background {
+  width: 100vw;
+  height: auto;
+  padding: 0px;
+  margin: 0px;
+  position: relative;
+  filter: brightness(0.8) hue-rotate(8deg);
+  z-index: -2;
+}
+
+div {
+  font-family: "liak", sans-serif;
+  color: #e4e9b2;
+  font-weight: lighter;
+  font-size: 2vw;
+}
+
+p {
+  color: #686A62;
+  font-family: "liak", serif;
+  position: relative;
+  display: grid;
+  
+}
+
+p.header {
+  position: absolute;
+  top: 2vw;
+  width: 40vw;
+  left: 55vw;
+  font-size: 1.6vw;
+  color: #e4e9b2;
+}
+
+p.header:hover {
+  color: yellow;
+  transition: 1s ease;
+}
+
+p.column {
+  font-size: 3vw;
+  display: block;
+  margin-top: 8vw;
+  margin-bottom: 0vw;
+  text-align: left;
+  position: relative;
+}
+
+
+
+div.pres {
+  position: relative;
+margin-top: 30vw;
+  margin-left: 5vw;
+  
+ 
+}
+
+div.proj {
+ position: relative;
+   margin-left: 5vw;
+}
+
+div.ex {
+ position: relative;
+   margin-left: 5vw;
+}
+
+div.thoughts {
+  position: relative;
+   margin-left: 5vw;
+}
+
+img.gif {
+  width: 22vw;
+  border-radius: 1vw;
+}
+
+div.fieldguide {
+  position: absolute;
+  top: 44vw;
+  height: 15vw;
+  color: white;
+  background-color: #e4e9b2;
+  width: 100vw;
+  border-radius: 3vw;
+  left: -95vw;
+   cursor: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/highlightbeetleresized.png?v=1731037942954"),
+    auto;
+}
+
+div.fieldguide:hover {
+  left: -10vw;
+  transition: ease-in-out 1s;
+  cursor: url("https://cdn.glitch.global/6dc0d0ec-4d0d-446d-a6ff-154f49020e73/highlightbeetleresized.png?v=1731037942954"),
+    auto;
+}
+
+p.innerfg1 {
+  position: relative;
+  top: 4.3vw;
+  color: #494a45;
+  left: 93vw;
+  display: inline-block;
+  rotate: 270deg;
+  font-size: 2vw;
+}
+
+div.presfg {
+  text-align: center;
+  position: absolute;
+  left: 12vw;
+  width: 20vw;
+  height: 5vw;
+  top: 1vw;
+  color: #494a45;
+  font-size: 1.5vw;
+}
+
+div.projfg {
+  text-align: center;
+
+  position: absolute;
+  left: 32vw;
+  width: 20vw;
+  height: 5vw;
+  top: 1vw;
+  color: #494a45;
+  font-size: 1.5vw;
+}
+
+div.exfg {
+  text-align: center;
+
+  position: absolute;
+  left: 52vw;
+  width: 20vw;
+  height: 5vw;
+  top: 1vw;
+  color: #494a45;
+  font-size: 1.5vw;
+}
+
+div.thoughtfg {
+  text-align: center;
+  position: absolute;
+  left: 72vw;
+  width: 20vw;
+  height: 5vw;
+  top: 1vw;
+  color: #494a45;
+  font-size: 1.5vw;
+}
+
+img.fg {
+  width: 19vw;
+  position: absolute;
+  left: 0vw;
+  top: -1vw;
+}
+
+div.ex1 {
+  position: absolute;
+  top: 68vw;
+  left: 16vw;
+}
+
+img.hover {
+  position: absolute;
+  top: 2.5vw;
+  left: -2.5vw;
+  filter: opacity(0);
+  height: 10vw;
+  border-radius: 1vw;
+}
+
+img.hover:hover {
+  filter: opacity(1);
+  transition: filter 0.5s ease;
+}
+
+div.ex2 {
+  position: absolute;
+  top: 60vw;
+  left: 42vw;
+}
+
+div.pres1 {
+  position: absolute;
+  top: 65vw;
+  left: 65vw;
+}
+
+div.ex3 {
+  position: absolute;
+  top: 95vw;
+  left: 13vw;
+}
+
+div.proj1 {
+  position: absolute;
+  top: 84vw;
+  left: 34vw;
+}
+
+div.ex4 {
+  position: absolute;
+  top: 101vw;
+  left: 50vw;
+}
+
+div.proj2 {
+  position: absolute;
+  top: 90vw;
+  left: 69vw;
+}
+
+div.ex5 {
+  position: absolute;
+  top: 130vw;
+  left: 15vw;
+}
+
+div.proj3 {
+  position: absolute;
+  top: 120vw;
+  left: 35vw;
+}
+
+div.thoughts1 {
+  position: absolute;
+  top: 128vw;
+  left: 67vw;
+}
+
+.collapsibletitle {
+  top: -5vw;
+  background-color: #494a45;
+  height: 5vw;
+  position: relative;
+  border-radius: 3vw;
+  text-align: center;
+}
+
+
+iframe {
+  width: 60%;
+  height: 25vw;
+  border: none;
+}
+
+
+body.all {
+  background-color: #e4e9b2;
+  border: 6vw solid #668F68;
+  height: auto;
+}
+
+img.gif2 {
+  width: 50vw;
+}
