@@ -1,0 +1,504 @@
+@font-face {
+  font-family: "akira";
+    src: url(https://cdn.glitch.global/a53e53a1-844e-4150-b92f-ddd017e3d345/Akira%20Expanded%20Demo.otf?v=1732860830858);
+}
+
+@font-face {
+  font-family: "garcia";
+  src: url(https://cdn.glitch.global/a53e53a1-844e-4150-b92f-ddd017e3d345/Garcia%20Demo-Regular.otf?v=1732861737467);
+}
+
+
+body {
+  background-color: blue;
+  overflow: hidden;
+}
+
+
+
+h1 {
+  width: 90vw;
+  font-size: 3.5vw;
+  display: flex;
+  color: blue;
+  background: white;
+  padding: 1vw;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "akira", serif;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  border: black 10px solid;
+  height: 4vw;
+}
+
+p {
+  position: relative;
+  font-size: 2vw;
+  background: black;
+  text-align: center;
+ height: auto;
+  display: block;
+  color: white;
+ 
+}
+
+
+div.scroll {
+  z-index: 2;
+  border: white 1px dashed;
+  overflow-y: scroll;
+}
+
+div.landinggrid {
+  display: grid;
+  width: 90vw;
+  margin: auto;
+  gap: 2vw;
+}
+
+a {
+  color: black;
+  font-size: 3vw;
+}
+
+div.who {
+  grid-column: 1;
+  grid-row: 1;
+  background-color: white;
+  color: black;
+  width: 43.5vw;
+}
+
+div.why {
+  grid-column: 1;
+  grid-row: 2;
+  background-color: white;
+  color: black;
+  width: 43.5vw;
+}
+
+div.how {
+  grid-column: 2;
+  grid-row: 1;
+  background-color: white;
+  color: black;
+}
+
+div.nowwhat {
+  grid-column: 2;
+  grid-row: 2;
+  background-color: white;
+  color: black;
+}
+
+input {
+  height: auto;
+  background-color: black;
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 1.5vw;
+  height: 4vw;
+  color: white;
+}
+
+#chat-container {
+ position: relative;
+  overflow-y: scroll;
+  height: 70vh;
+  background: transparent;
+  font-size: 2vw;
+ width: auto;
+  display: grid;
+  padding: 0px;
+  grid-template-columns: auto;
+  column-gap: 0px;
+  justify-content: right;
+}
+
+canvas {
+  top: 0px;
+  margin: auto;
+}
+
+p.index {
+  position: relative;
+  top: 30vw;
+}
+
+div.form {
+  width: 19vw;
+  font-size: 2vw;
+  position: absolute;
+  top: 25vh;
+  text-align: right;
+ color: yellow;
+  border: blue 5px solid;
+  display: inline;
+  right: 5vw;
+  scrollbar-color: transparent transparent;
+scrollbar-width: 0px;
+  bottom: 10vh;
+  height: auto;
+  overflow: hidden;
+}
+
+div.header {
+  position: relative;
+ margin-left: 2vw;
+ align-items: center;
+
+}
+
+img.index {
+  width: 50vw;
+  margin-left: 3vw;
+}
+
+mark {
+  background: black;
+  color: blue;
+}
+
+p.imagine {
+ cursor: pointer;
+  left: 5vw;
+  display: inline;
+  width: 40vw;
+  height: 2.5vw;
+  color: red;
+  font-family: "Helvetica", sans-serif;
+  text-decoration: double underline;
+}
+
+p.continue {
+  background: yellow;
+  display: inline;
+  position: absolute;
+  bottom: 2vw;
+  left: 5vw;
+  font-size: 3vw;
+  padding: .5vw;
+  color: black;
+ 
+}
+
+body.conservative {
+  background: black;
+}
+
+h2.conserv {
+  position: relative;
+  display: inline-block;
+  top: 3vw;
+  left: 6vw;
+  color: white;
+  cursor: pointer;
+  font-size: 1.5vw;
+}
+
+.conservativediv {
+  border: yellow 3px solid;
+  background: grey;
+  position: absolute;
+top: 0px;
+  height: 100vh;
+  width: 100vw;
+  z-index: -1;
+}
+
+a.link {
+  position: relative;
+  top: 5vw;
+  left: 6vw;
+  display: grid;
+  color: red;
+  font-size: 4vw;
+  font-family: "akira", sans-serif;
+  bottom: 0px;
+ 
+}
+
+div.sidebar1 {
+
+  background: white;
+  color: red;
+  width: 23vw;
+  position: absolute;
+  right: 5vw;
+  font-size: 1vw;
+  font-family: "Verdana", sans-serif;
+  text-align: center;
+  border: red .5vw solid;
+ top: 4vw;
+}
+
+img.conservside {
+  padding: 0px;
+  position: relative;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 19.5vw;
+  border: blue solid .5vw;
+}
+
+p.sidebar {
+  background: black;
+  font-family: serif;
+  color: white;
+  padding-bottom: 0px;
+  margin: 1vw;
+  height: auto;
+  display: inline block;
+  font-size: 1.5vw;
+}
+
+p.eagle {
+  color: white;
+  background: transparent;
+  font-size: .3vw;
+  position: absolute;
+  bottom: 10vw;
+    left: 4vw;
+}
+
+p.eagle:hover {
+  letter-spacing: 1vw;
+  transition: letter-spacing ease 2s;
+}
+
+div.hathider {
+  background: black;
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+body.scroll {
+  overflow-y: scroll;
+}
+
+div.container2 {
+  position: absolute;
+  top: 700px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  width: 95vw;
+  left: 2vw;
+  
+}
+
+div.container2v2 {
+  position: absolute;
+  top: 70vw;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  width: 95vw;
+  left: 2vw;
+  padding-bottom: 5vw;
+}
+
+div.link1 {
+  grid-column: 1;
+  text-align: center;
+ border: black solid 2px;
+  color: white;
+  width: 30vw;
+}
+
+div.link2 {
+  grid-column: 2;
+   text-align: center;
+ border: black solid 2px;
+  color: white;
+  width: 30vw;
+}
+
+div.link3 {
+  grid-column: 3;
+   text-align: center;
+ border: black solid 2px;
+  color: white;
+  width: 30vw;
+}
+
+a.links {
+  font-size: 2.5vw;
+  color: white;
+}
+
+div.link4 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row: 2;
+  text-align: center;
+  margin-top: 3vw;
+  color: white;
+  font-size: 2.5vw;
+}
+
+video {
+position: relative;
+  padding-left: auto;
+  padding-right: auto;
+  top: 0px;
+  width: 40vw;
+  border: transparent;
+  left: 28vw;
+}
+
+div.fullscreen {
+  width: 100vw;
+  height: 100vh;
+}
+
+p.off {
+  position: absolute;
+  top: 25vw;
+  display: inline;
+  width: 80vw;
+  left: 10vw;
+  font-size: 5vw;
+  height: auto;
+  background: red;
+}
+
+div.showwhy {
+ 
+  position: absolute;
+  top: 0vw;
+}
+
+div.vis {
+  position: absolute;
+  left: 700px;
+  top: 30px;
+  color: white;
+  font-family: "akira", sans-serif;
+  font-size: 8vh;
+  width: 10vw;
+}
+
+div.vis:hover {
+  color: yellow;
+}
+
+div.whotext {
+  position: absolute;
+  top: 320px;
+  line-height: 300%;
+  font-size: 20px;
+  left: 750px;
+  width: 800px;
+  font-family: "Verdana", sans-serif;
+  
+}
+
+mark.whotext {
+  color: yellow;
+  background: black;
+  
+}
+
+p.topic {
+  position: absolute;
+  width: 40vw;
+  text-align: left;
+  color: yellow;
+  font-family: "arial", sans-serif;
+  background: transparent;
+  font-size: 1vw;
+  bottom: 5vw;
+  left: 10vw;
+  
+}
+
+div.wheregrid {
+  display: grid;
+  grid-template-rows: auto auto auto auto;
+ 
+  width: 80vw;
+  position: absolute;
+  left: 10vw;
+  color: white;
+  font-size: 2vw;
+  font-family: "Trebuchet MS", serif;
+  
+}
+
+div.tate {
+  grid-column: 1;
+  grid-row: 1;
+  width: 20vw;
+}
+
+div.elon {
+  grid-column: 2;
+  grid-row: 1;
+  width: 20vw;
+}
+
+div.rogan {
+  grid-column: 3;
+  grid-row: 1;
+  width: 20vw;
+}
+
+div.ross {
+  grid-column: 4;
+  grid-row: 1;
+  width: 20;
+}
+
+img.gif {
+  z-index: 2;
+  width: 20vw;
+  position: relative;
+  top: 0px;
+}
+
+img.gif:hover {
+  filter: opacity(0);
+ 
+}
+
+p.wheretext {
+  background: red;
+  font-size: 2vw;
+  height: auto;
+  width: 80vw;
+  left: 10vw;
+  text-align: left;
+  font-family: "Verdana", sans-serif;
+  padding-top: auto;
+  padding-bottom: auto;
+}
+
+.slop {
+  color: red;
+  font-size: 3vw;
+  bottom: 4vh;
+  position: absolute;
+  height: auto;
+width: 70vw;
+  left: 15vw;
+}
+
+.slop2 {
+ color: red;
+  font-size: 3vw;
+  bottom: 4vh;
+  height: auto;
+width: 70vw;
+  left: 15vw;
+}
+
+.help {
+  color: white;
+  font-size: 2vw;
+}
